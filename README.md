@@ -1,19 +1,36 @@
-# Bubble Analysis Research
+# Bubble Dynamics Analysis for Thermal Systems
 
-This repository contains image-based bubble detection and analysis pipeline.
+This repository presents an image-based quantitative bubble analysis pipeline
+for investigating phase-change heat transfer phenomena.
 
-## Research Topics
-- Bubble count vs time
-- Bubble spatial distribution
-- Bubble coverage ratio
-- Coalescence detection
-- Nucleation site analysis
+## Research Motivation
+Bubble dynamics play a critical role in boiling heat transfer,
+microfluidic cooling, and semiconductor thermal management.
+Understanding nucleation, growth, coalescence, and spatial distribution
+is essential for high-performance cooling system design.
 
-## Method
-- Image preprocessing
-- ROI masking
+## Research Objectives
+- Bubble count evolution over time
+- Spatial distribution mapping
+- Bubble coverage ratio estimation
+- Coalescence detection and tracking
+- Nucleation site identification
+
+## Methodology
+- ROI extraction excluding central hole
 - Multi-scale blob detection
-- Statistical analysis
+- Adaptive thresholding and enhancement
+- Temporal statistical analysis
+- Morphological filtering
+
+## Potential Applications
+- Microchannel cooling in semiconductor devices
+- Boiling heat transfer analysis
+- Two-phase flow diagnostics
+- AI-assisted thermal reliability monitoring
 
 ## Author
-Sumi (Hannam University)
+Sumi  
+Hannam University  
+Department of Mathematics & Big Data  
+Semiconductor Thermal Research
